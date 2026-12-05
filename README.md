@@ -12,7 +12,7 @@ Teams working with TypeScript systems need predictable architecture, verified do
 
 - Modular architecture built around TypeScript
 - Includes 1 curated architecture & technical documentation files
-- Structured public Repocoy layout generated with source isolation
+- Structured public showcase layout generated with source isolation
 
 ## Technology Stack
 
@@ -20,7 +20,7 @@ Teams working with TypeScript systems need predictable architecture, verified do
 
 ## Credits & Acknowledgements
 
-Maintained by Odum20 (Odum20). Published via Repocoy Builder.
+Maintained by Odum20 (Odum20). Published via Repocoy Showcase Builder.
 
 ## Relevant Links
 
@@ -29,7 +29,7 @@ Maintained by Odum20 (Odum20). Published via Repocoy Builder.
 
 ## License
 
-Repocoy documentation and visual artifacts are provided under **All Rights Reserved**.
+Showcase documentation and visual artifacts are provided under **All Rights Reserved**.
 
 ---
-_Curated via Repocoy Builder from private repository `Odum20/Ewioo-`. Proprietary source code remains private and excluded._
+_Curated via Repocoy Showcase Builder from private repository `Odum20/Ewioo-`. Proprietary source code remains private and excluded._
