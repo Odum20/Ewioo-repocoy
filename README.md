@@ -1,5 +1,7 @@
 # Ewioo
 
+[![Published with Repocoy](./.repocoy/verified-badge.svg)](https://repo-coy.vercel.app/verify/Odum20/Ewioo-repocoy)
+
 ## Project Overview
 
 Ewioo!! — A stylized 3D low-poly endless runner set on the vibrant market streets of Ghana. Dodge oncoming trotro buses, outsmart crossing market women, gobble down Gob3 for turbo fart boosts, and outrun an angry armed mob! Built with Three.js, React 19, TypeScript & Tailwind CSS.

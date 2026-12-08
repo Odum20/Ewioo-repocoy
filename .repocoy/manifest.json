@@ -12,7 +12,7 @@
   "excludedSourceFilesCount": 112,
   "publicRepoName": "Ewioo-repocoy",
   "publicRepoFullName": "Odum20/Ewioo-repocoy",
-  "publishedAt": "2026-12-05",
+  "publishedAt": "2026-12-08",
   "headline": "Ewioo",
   "description": "Ewioo!! — A stylized 3D low-poly endless runner set on the vibrant market streets of Ghana. Dodge oncoming trotro buses, outsmart crossing market women, gobble down Gob3 for turbo fart boosts, and outrun an angry armed mob! Built with Three.js, React 19, TypeScript & Tailwind CSS.",
   "summary": "Ewioo!! — A stylized 3D low-poly endless runner set on the vibrant market streets of Ghana. Dodge oncoming trotro buses, outsmart crossing market women, gobble down Gob3 for turbo fart boosts, and outrun an angry armed mob! Built with Three.js, React 19, TypeScript & Tailwind CSS.",
@@ -54,6 +54,7 @@
       "name": "Screenshot 2026-12-01 074555.png",
       "folder": "screenshots",
       "content": "",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/Ewioo-repocoy/HEAD/screenshots/Screenshot%202026-12-01%20074555.png",
       "mimeType": "image/png",
       "isBase64": true,
       "sizeBytes": 833047,
@@ -66,6 +67,7 @@
       "name": "ewioo-winner-emmanuel-ammisah.webp",
       "folder": "screenshots",
       "content": "",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/Ewioo-repocoy/HEAD/screenshots/ewioo-winner-emmanuel-ammisah.webp",
       "mimeType": "image/webp",
       "isBase64": true,
       "sizeBytes": 195748,
@@ -78,6 +80,7 @@
       "name": "Screenshot 2026-11-20 140842.png",
       "folder": "screenshots",
       "content": "",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/Ewioo-repocoy/HEAD/screenshots/Screenshot%202026-11-20%20140842.png",
       "mimeType": "image/png",
       "isBase64": true,
       "sizeBytes": 1353490,
@@ -90,6 +93,7 @@
       "name": "c95bb1e3-b7a3-43ba-ad30-74169c3bb35b.webp",
       "folder": "screenshots",
       "content": "",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/Ewioo-repocoy/HEAD/screenshots/c95bb1e3-b7a3-43ba-ad30-74169c3bb35b.webp",
       "mimeType": "image/webp",
       "isBase64": true,
       "sizeBytes": 107012,
@@ -102,6 +106,7 @@
       "name": "Screenshot 2026-11-15 084926.png",
       "folder": "screenshots",
       "content": "",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/Ewioo-repocoy/HEAD/screenshots/Screenshot%202026-11-15%20084926.png",
       "mimeType": "image/png",
       "isBase64": true,
       "sizeBytes": 368391,
@@ -114,6 +119,7 @@
       "name": "Screenshot 2026-11-17 094707.png",
       "folder": "screenshots",
       "content": "",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/Ewioo-repocoy/HEAD/screenshots/Screenshot%202026-11-17%20094707.png",
       "mimeType": "image/png",
       "isBase64": true,
       "sizeBytes": 1092469,
@@ -123,5 +129,43 @@
     }
   ],
   "quarantineOverrideUnlocked": false,
-  "overriddenAssetIds": []
+  "overriddenAssetIds": [],
+  "proofOfWorkDisplay": {
+    "showBrand": true,
+    "showCommitStats": true,
+    "showStack": true
+  },
+  "proofOfWork": {
+    "enabled": true,
+    "algorithm": "HMAC-SHA256",
+    "fingerprint": "12a0726da612",
+    "signature": "12a0726da61249f6a8e9c609db2107a90012ce0e358035bf27c8c4cfda7d4c32",
+    "verifyPath": "/verify/Odum20/Ewioo-repocoy",
+    "display": {
+      "showBrand": true,
+      "showCommitStats": true,
+      "showStack": true
+    },
+    "stats": {
+      "version": "1.0",
+      "sourceRepoFullName": "Odum20/Ewioo-",
+      "publicRepoFullName": "Odum20/Ewioo-repocoy",
+      "primaryLanguage": "React",
+      "languages": [
+        "React",
+        "Three.js",
+        "Gemini API",
+        "TypeScript",
+        "Express",
+        "Tailwind CSS",
+        "Firebase",
+        "Bun"
+      ],
+      "commitCount": 56,
+      "lockedSourceFilesCount": 112,
+      "includedFilesCount": 8,
+      "includedFilesSha256": "5619b07271d2c2f421f583fd52c568da5efe24c1ef6dbd25260ee5a167df7671",
+      "issuedAt": "2026-12-08T15:41:54.300Z"
+    }
+  }
 }
