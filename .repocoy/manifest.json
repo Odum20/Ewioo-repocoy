@@ -1,18 +1,16 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "generator": "repocoy",
-  "originRepoName": "Ewioo-",
-  "sourceRepoId": "1456504998",
-  "sourceRepoFullName": "Odum20/Ewioo-",
+  "sourceRepoHash": "cfccebcad5783831ebb8d598d3f41554d2331e4f8dcbc9b5d4692f9eb0d12fb5",
   "boundaryCounts": {
-    "sourceFilesProtected": 112,
-    "includedFilesCount": 10,
+    "sourceFilesProtected": 113,
+    "includedFilesCount": 13,
     "failedFilesCount": 0
   },
-  "excludedSourceFilesCount": 112,
+  "excludedSourceFilesCount": 113,
   "publicRepoName": "Ewioo-repocoy",
   "publicRepoFullName": "Odum20/Ewioo-repocoy",
-  "publishedAt": "2026-12-08",
+  "publishedAt": "2026-12-10",
   "headline": "Ewioo",
   "description": "Ewioo!! — A stylized 3D low-poly endless runner set on the vibrant market streets of Ghana. Dodge oncoming trotro buses, outsmart crossing market women, gobble down Gob3 for turbo fart boosts, and outrun an angry armed mob! Built with Three.js, React 19, TypeScript & Tailwind CSS.",
   "summary": "Ewioo!! — A stylized 3D low-poly endless runner set on the vibrant market streets of Ghana. Dodge oncoming trotro buses, outsmart crossing market women, gobble down Gob3 for turbo fart boosts, and outrun an angry armed mob! Built with Three.js, React 19, TypeScript & Tailwind CSS.",
@@ -21,6 +19,9 @@
   "includedFiles": [
     "README.md",
     "LICENSE",
+    "mall ewiioo.jpg",
+    "images/Screenshot 2026-11-13 102453.png",
+    "images/Screenshot 2026-11-15 084926.png",
     "screenshots/Screenshot 2026-12-01 074555.png",
     "screenshots/ewioo-winner-emmanuel-ammisah.webp",
     "screenshots/Screenshot 2026-11-20 140842.png",
@@ -31,10 +32,11 @@
     ".repocoy/manifest.json"
   ],
   "coverImageUrl": "https://raw.githubusercontent.com/Odum20/Ewioo-repocoy/HEAD/.repocoy/showcase-preview.png",
-  "previewImageSource": "app-logo",
-  "previewAssetPath": "public/apple-touch-icon.png",
-  "liveDemoUrl": "https://ewi-chase.vercel.app",
+  "previewImageSource": "manual",
   "selectedAssetIds": [
+    "custom_1796380633756_x8upo",
+    "custom_1796380611648_vdua6",
+    "asset_1456504998_14_mall_ewiioo_jpg",
     "custom_1796502562370_tfhkg",
     "custom_1796502566764_hsp67",
     "custom_1796502566844_sghw1",
@@ -46,9 +48,49 @@
   "assetOverrides": {},
   "assetReplacements": {},
   "customFolders": [
+    "images",
     "screenshots"
   ],
   "customAssets": [
+    {
+      "id": "custom_1796380633756_x8upo",
+      "name": "Screenshot 2026-11-13 102453.png",
+      "folder": "images",
+      "content": "",
+      "mimeType": "image/png",
+      "isBase64": true,
+      "sizeBytes": 261755,
+      "category": "screenshot",
+      "previewType": "image",
+      "uploadedAt": "2026-12-04T10:37:13.756Z",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/Ewioo-repocoy/HEAD/images/Screenshot%202026-11-13%20102453.png"
+    },
+    {
+      "id": "custom_1796380611648_vdua6",
+      "name": "Screenshot 2026-11-15 084926.png",
+      "folder": "images",
+      "content": "",
+      "mimeType": "image/png",
+      "isBase64": true,
+      "sizeBytes": 368391,
+      "category": "screenshot",
+      "previewType": "image",
+      "uploadedAt": "2026-12-04T10:36:51.648Z",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/Ewioo-repocoy/HEAD/images/Screenshot%202026-11-15%20084926.png"
+    },
+    {
+      "id": "custom_1796380562698_5m6kf",
+      "name": "Screenshot 2026-11-17 082435.png",
+      "folder": "images",
+      "content": "",
+      "mimeType": "image/png",
+      "isBase64": true,
+      "sizeBytes": 1077243,
+      "category": "screenshot",
+      "previewType": "image",
+      "uploadedAt": "2026-12-04T10:36:02.698Z",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/Ewioo-repocoy/HEAD/images/Screenshot%202026-11-17%20082435.png"
+    },
     {
       "id": "custom_1796502562370_tfhkg",
       "name": "Screenshot 2026-12-01 074555.png",
@@ -130,6 +172,9 @@
   ],
   "quarantineOverrideUnlocked": false,
   "overriddenAssetIds": [],
+  "acknowledgedWarningPaths": [
+    "README.md"
+  ],
   "proofOfWorkDisplay": {
     "showBrand": true,
     "showCommitStats": true,
@@ -138,17 +183,16 @@
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "12a0726da612",
-    "signature": "12a0726da61249f6a8e9c609db2107a90012ce0e358035bf27c8c4cfda7d4c32",
-    "verifyPath": "/verify/Odum20/Ewioo-repocoy",
+    "fingerprint": "de24d63c9f57",
+    "signature": "de24d63c9f575526c99e609de400668c94dd1412c3a53f7037b9d61fe53811b9",
     "display": {
       "showBrand": true,
       "showCommitStats": true,
       "showStack": true
     },
     "stats": {
-      "version": "1.0",
-      "sourceRepoFullName": "Odum20/Ewioo-",
+      "version": "1.1",
+      "sourceRepoHash": "cfccebcad5783831ebb8d598d3f41554d2331e4f8dcbc9b5d4692f9eb0d12fb5",
       "publicRepoFullName": "Odum20/Ewioo-repocoy",
       "primaryLanguage": "React",
       "languages": [
@@ -161,11 +205,11 @@
         "Firebase",
         "Bun"
       ],
-      "commitCount": 56,
-      "lockedSourceFilesCount": 112,
-      "includedFilesCount": 8,
-      "includedFilesSha256": "5619b07271d2c2f421f583fd52c568da5efe24c1ef6dbd25260ee5a167df7671",
-      "issuedAt": "2026-12-08T15:41:54.300Z"
+      "commitCount": 58,
+      "lockedSourceFilesCount": 113,
+      "includedFilesCount": 11,
+      "includedFilesSha256": "3edef3a14d32e9a543d96be269c3f757c692213e8807eee50368d509617becf0",
+      "issuedAt": "2026-12-10T21:31:25.430Z"
     }
   }
 }
