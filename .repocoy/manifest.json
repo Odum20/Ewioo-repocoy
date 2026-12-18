@@ -181,8 +181,8 @@
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "2544852b73f8",
-    "signature": "2544852b73f81c3562856fe240dd20fa380b5e48ec7ae1b0bcf7836fae27315b",
+    "fingerprint": "8c9ac035f675",
+    "signature": "8c9ac035f67559e374e73f1c10f414c819842b32aa093eae00956e5b5cc45445",
     "display": {
       "showBrand": true,
       "showCommitStats": true,
@@ -207,7 +207,7 @@
       "lockedSourceFilesCount": 114,
       "includedFilesCount": 11,
       "includedFilesSha256": "3edef3a14d32e9a543d96be269c3f757c692213e8807eee50368d509617becf0",
-      "issuedAt": "2026-12-18T00:07:54.994Z"
+      "issuedAt": "2026-12-18T00:23:38.426Z"
     }
   },
   "schemaVersion": "1.1",
