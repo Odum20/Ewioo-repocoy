@@ -3,11 +3,10 @@
   "generator": "repocoy",
   "sourceRepoHash": "cfccebcad5783831ebb8d598d3f41554d2331e4f8dcbc9b5d4692f9eb0d12fb5",
   "boundaryCounts": {
-    "sourceFilesProtected": 113,
-    "includedFilesCount": 13,
-    "failedFilesCount": 0
+    "includedFilesCount": 12,
+    "sourceFilesProtected": 114
   },
-  "excludedSourceFilesCount": 113,
+  "excludedSourceFilesCount": 114,
   "publicRepoName": "Ewioo-repocoy",
   "publicRepoFullName": "Odum20/Ewioo-repocoy",
   "publishedAt": "2026-12-10",
@@ -17,18 +16,17 @@
   "license": "All-Rights-Reserved",
   "primaryLanguage": "TypeScript",
   "includedFiles": [
-    "README.md",
     "LICENSE",
-    "mall ewiioo.jpg",
+    "README.md",
     "images/Screenshot 2026-11-13 102453.png",
     "images/Screenshot 2026-11-15 084926.png",
-    "screenshots/Screenshot 2026-12-01 074555.png",
-    "screenshots/ewioo-winner-emmanuel-ammisah.webp",
-    "screenshots/Screenshot 2026-11-20 140842.png",
-    "screenshots/c95bb1e3-b7a3-43ba-ad30-74169c3bb35b.webp",
+    "mall ewiioo.jpg",
     "screenshots/Screenshot 2026-11-15 084926.png",
     "screenshots/Screenshot 2026-11-17 094707.png",
-    ".repocoy/showcase-preview.png",
+    "screenshots/Screenshot 2026-11-20 140842.png",
+    "screenshots/Screenshot 2026-12-01 074555.png",
+    "screenshots/c95bb1e3-b7a3-43ba-ad30-74169c3bb35b.webp",
+    "screenshots/ewioo-winner-emmanuel-ammisah.webp",
     ".repocoy/manifest.json"
   ],
   "coverImageUrl": "https://raw.githubusercontent.com/Odum20/Ewioo-repocoy/HEAD/.repocoy/showcase-preview.png",
@@ -183,8 +181,8 @@
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "de24d63c9f57",
-    "signature": "de24d63c9f575526c99e609de400668c94dd1412c3a53f7037b9d61fe53811b9",
+    "fingerprint": "2544852b73f8",
+    "signature": "2544852b73f81c3562856fe240dd20fa380b5e48ec7ae1b0bcf7836fae27315b",
     "display": {
       "showBrand": true,
       "showCommitStats": true,
@@ -205,11 +203,13 @@
         "Firebase",
         "Bun"
       ],
-      "commitCount": 58,
-      "lockedSourceFilesCount": 113,
+      "commitCount": 59,
+      "lockedSourceFilesCount": 114,
       "includedFilesCount": 11,
       "includedFilesSha256": "3edef3a14d32e9a543d96be269c3f757c692213e8807eee50368d509617becf0",
-      "issuedAt": "2026-12-10T21:31:25.430Z"
+      "issuedAt": "2026-12-18T00:07:54.994Z"
     }
-  }
+  },
+  "schemaVersion": "1.1",
+  "lastSyncedAt": "Just now"
 }
